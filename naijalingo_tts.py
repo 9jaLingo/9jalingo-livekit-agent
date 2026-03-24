@@ -7,7 +7,7 @@ Usage in agent.py:
     from naijalingo_tts import NaijaLingoTTS
 
     tts=NaijaLingoTTS(
-        base_url=os.getenv("NAIJALINGO_BASE_URL", "https://www.9jalingo.org/api-documentation"),
+        base_url=os.getenv("NAIJALINGO_BASE_URL", "https://api.9jalingo.org/"),
         speaker="ada_pcm",
         language="pcm",
     )
@@ -36,7 +36,7 @@ class NaijaLingoTTS(tts.TTS):
         self,
         *,
         api_key: str,
-        base_url: str = "https://www.9jalingo.org/api-documentation",
+        base_url: str = "https://api.9jalingo.org/",
         speaker: str = "ada_pcm",
         language: str = "pcm",
         model: str = "9javox",
@@ -49,7 +49,7 @@ class NaijaLingoTTS(tts.TTS):
         """
         Args:
             base_url:           Root URL of the running 9jalingo-openai-server
-                                (e.g. "https://www.9jalingo.org/api-documentation").
+                                (e.g. "https://api.9jalingo.org/").
             api_key:            API key sent as ``Authorization: Bearer <key>``.
             speaker:            Speaker ID (e.g. "ada_pcm", "emeka_ig").
                                 The server auto-detects the language from the speaker name.

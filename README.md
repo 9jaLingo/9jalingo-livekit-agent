@@ -76,7 +76,7 @@ LIVEKIT_URL=wss://your-project.livekit.cloud
 OPENAI_API_KEY=your_openai_api_key
 
 # 9jaLingo TTS server
-NAIJALINGO_BASE_URL=https://www.9jalingo.org/api-documentation
+NAIJALINGO_BASE_URL=[https://api.9jalingo.org/](https://api.9jalingo.org/)
 NAIJALINGO_SPEAKER=ada_pcm
 NAIJALINGO_LANGUAGE=pcm
 ```
@@ -133,7 +133,7 @@ This project uses `naijalingo_tts.py` — a first-class LiveKit TTS plugin that 
 
 | Variable | Default | Description |
 |---|---|---|
-| `NAIJALINGO_BASE_URL` | `https://www.9jalingo.org/api-documentation` | Root URL of the 9jaLingo server (with or without `/v1`) |
+| `NAIJALINGO_BASE_URL` | `https://api.9jalingo.org/` | Root URL of the 9jaLingo server (with or without `/v1`) |
 | `NAIJALINGO_SPEAKER` | `ada_pcm` | Speaker ID — language is auto-detected from the name |
 | `NAIJALINGO_LANGUAGE` | `pcm` | Language tag fallback: `pcm`, `ha`, `ig`, `yo` |
 
